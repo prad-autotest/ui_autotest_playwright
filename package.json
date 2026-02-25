@@ -1,0 +1,23 @@
+{
+  "name": "ui_autotest_bdd",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "@cucumber/messages": "^32.0.1",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "allure-commandline": "^2.36.0",
+    "allure-cucumberjs": "^3.4.5",
+    "allure-js-commons": "^3.4.5",
+    "allure-playwright": "^3.4.5",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.3.1",
+    "i": "^0.3.7"
+  }
+}
